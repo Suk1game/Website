@@ -1,3 +1,6 @@
+header {
+            background-color: #7b0045;
+    } 
 body{
     
 
@@ -12,28 +15,30 @@ body{
     font-family: "Rock Salt", cursive;
     font-weight: 400;
     font-style: normal;
-    background-color: #ff008e
+    background-color: #7b0045
     
     
-        
-        header {
-            background-color: #808080;
-    } 
     
-    navbutton {   
+    nav{
+        width:427px;
+        height:315px;
+        padding:5px;
+    }
+    .navbutton {   
     background-color: #ff008e#b5b5b5;
+    width: 5%;
     }
     
     a:link {
-        color:#ff008e
+        color:#ff008e;
     }
     
     a:visited {
-        color:#3600ff
+        color:#3600ff;
     }
     
     a:hover {
-        color:#00ddff
+        color:#00ddff;
     }
     
     
